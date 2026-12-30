@@ -1,0 +1,12 @@
+{
+  "name": "which-agent-wins",
+  "version": "0.1.0",
+  "description": "Find out which coding agent is best at your repo, using changes your team already merged as the test.",
+  "type": "module",
+  "bin": { "which-agent-wins": "bin/which-agent-wins.js" },
+  "files": ["bin", "src", "docs/src", "docs/style.css", "skills"],
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test", "start": "node scripts/serve.js" },
+  "keywords": ["benchmark", "evals", "claude-code", "codex", "gemini-cli", "coding-agents"],
+  "license": "MIT"
+}

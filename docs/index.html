@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Find out which coding agent is best at your repo, using changes you already merged.">
+<title>Which Agent Wins Here?</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="src/app.js"></script>
+</head>
+<body>
+<header>
+  <h1>Which agent wins here?</h1>
+  <p>Public benchmarks test someone else's code. This one asks agents to redo changes your team already merged, then runs your own tests.</p>
+  <pre>npx github:aadithya200718/which-agent-wins mine --test "npm test"</pre>
+  <label>Open a results.json <input id="file" type="file" accept="application/json"></label>
+</header>
+<main><p id="status" role="status"></p><div id="boards"></div></main>
+</body>
+</html>
