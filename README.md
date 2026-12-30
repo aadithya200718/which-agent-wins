@@ -49,7 +49,7 @@ npx github:aadithya200718/which-agent-wins report
 
 ## Share your results
 
-`report --share results.json` leaves out task titles and custom commands. It keeps the repo name, commit ids, agent names and scores. To add yours to the public board, put the file in `docs/results/`, list it in `docs/results/index.json` and open a pull request.
+`report --share results.json` leaves out task titles and custom commands. It keeps the repo name, commit ids, agent names and scores. To add yours to the [public board](https://aadithya200718.github.io/which-agent-wins/), put the file in `docs/results/`, list it in `docs/results/index.json` and open a pull request.
 
 ## Development
 
